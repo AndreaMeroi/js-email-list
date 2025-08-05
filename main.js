@@ -59,12 +59,27 @@ for (let i = 0; i < 10; i++) {
 
 }
 
+// INSERIRE BOTTONE CHE AL CLICK FACCIA IL FETCH DI ALTRE 10 EMAIL (SOSTITUENDO LE ALTRE)
+
+//-creare bottone
+const button = document.getElementById('Refresh');
+button.addEventListener('click', function (fetch) {
 
 
+}
+
+
+)
+
+
+
+//-inserire evento nel bottone
+//-eseguire fetch attraverso l'evento 
 
 // ABBELLIRE CON CSS E BOOSTRAP
 
-// INSERIRE BOTTONE CHE AL CLICK FACCIA IL FETCH DI ALTRE 10 EMAIL (SOSTITUENDO LE ALTRE)
+
+
 
 
 
